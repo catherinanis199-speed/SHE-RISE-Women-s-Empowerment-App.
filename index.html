@@ -3,221 +3,473 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>SHE RISE | Empower Every Woman</title>
 
 <style>
 * {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
 }
 
-     
-    <div class="logo-container">
-    <img src="she-rise-logo.png"
-         alt="SHE RISE Logo"
-         style="width:220px; max-width:90%; height:auto;">
-</div>
 body {
-  font-family: Arial, sans-serif;
-  background: #fff5fa;
-  color: #39243b;
+    font-family: Arial, sans-serif;
+    background: #fff5fa;
+    color: #39243b;
+    line-height: 1.6;
 }
+
+/* HEADER */
 
 header {
-  background: #9c367b;
-  color: white;
-  padding: 22px;
-  text-align: center;
+    background: white;
+    padding: 15px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
 }
 
-header h1 {
-  font-size: 32px;
-  letter-spacing: 2px;
+.logo-container img {
+    width: 150px;
+    max-width: 100%;
+    height: auto;
 }
 
 nav {
-  background: #70265e;
-  padding: 15px;
-  text-align: center;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
 }
 
 nav a {
-  color: white;
-  text-decoration: none;
-  margin: 12px;
-  font-weight: bold;
+    text-decoration: none;
+    color: #6b286b;
+    font-weight: bold;
+    transition: 0.3s;
 }
+
+nav a:hover {
+    color: #e83e8c;
+}
+
+/* HERO SECTION */
 
 .hero {
-  text-align: center;
-  padding: 75px 20px;
-  background: linear-gradient(135deg, #f8c8df, #e8b9ef);
+    min-height: 480px;
+    background: linear-gradient(135deg, #f7c5df, #c9a7e8);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 60px 20px;
 }
 
-.hero h2 {
-  font-size: 38px;
-  margin-bottom: 15px;
+.hero h1 {
+    font-size: 48px;
+    color: #57245f;
+    margin-bottom: 15px;
 }
 
 .hero p {
-  font-size: 18px;
-  margin-bottom: 25px;
+    font-size: 20px;
+    max-width: 650px;
+    margin-bottom: 25px;
 }
 
 .btn {
-  display: inline-block;
-  background: #9c367b;
-  color: white;
-  padding: 13px 25px;
-  border-radius: 25px;
-  text-decoration: none;
-  border: none;
-  cursor: pointer;
-  font-size: 16px;
+    display: inline-block;
+    background: #8e398f;
+    color: white;
+    padding: 13px 30px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
 }
+
+.btn:hover {
+    background: #e83e8c;
+    transform: translateY(-3px);
+}
+
+/* GENERAL SECTIONS */
 
 section {
-  padding: 45px 20px;
-  text-align: center;
+    padding: 65px 8%;
+    text-align: center;
 }
 
-section h2 {
-  color: #9c367b;
-  margin-bottom: 25px;
+.section-title {
+    font-size: 32px;
+    color: #782d78;
+    margin-bottom: 15px;
 }
 
-.cards {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 20px;
+.section-description {
+    max-width: 750px;
+    margin: 0 auto 35px;
 }
 
-.card {
-  background: white;
-  width: 250px;
-  padding: 25px;
-  border-radius: 15px;
-  box-shadow: 0 3px 12px #dfc6d5;
+/* FEATURES */
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    margin-top: 35px;
 }
 
-.card h3 {
-  color: #9c367b;
-  margin: 12px 0;
+.feature-card {
+    background: white;
+    padding: 30px 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.07);
+    transition: 0.3s;
 }
 
-.card p {
-  margin-bottom: 15px;
-  line-height: 1.5;
+.feature-card:hover {
+    transform: translateY(-7px);
 }
 
-.card a {
-  color: #9c367b;
-  font-weight: bold;
+.feature-card h3 {
+    color: #a13b91;
+    margin-bottom: 12px;
 }
+
+.feature-icon {
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+/* LEARNING */
+
+.learning {
+    background: #fbe4f1;
+}
+
+.learning-card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.07);
+}
+
+.learning-card h3 {
+    color: #782d78;
+    margin-bottom: 10px;
+}
+
+.learning-card p {
+    margin-bottom: 20px;
+}
+
+.small-btn {
+    display: inline-block;
+    background: #a13b91;
+    color: white;
+    padding: 10px 22px;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+}
+
+.small-btn:hover {
+    background: #e83e8c;
+}
+
+/* ABOUT */
+
+.about {
+    background: white;
+}
+
+.about p {
+    max-width: 800px;
+    margin: auto;
+    font-size: 17px;
+}
+
+/* CALL TO ACTION */
+
+.join {
+    background: linear-gradient(135deg, #a13b91, #e58ab9);
+    color: white;
+}
+
+.join h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.join .btn {
+    background: white;
+    color: #782d78;
+    margin-top: 20px;
+}
+
+/* FOOTER */
 
 footer {
-  background: #70265e;
-  color: white;
-  padding: 25px;
-  text-align: center;
+    background: #39243b;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+footer a {
+    color: #ffc4e1;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+/* MOBILE DESIGN */
+
+@media (max-width: 700px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero p {
+        font-size: 17px;
+    }
+
+    .section-title {
+        font-size: 27px;
+    }
 }
 </style>
 </head>
 
 <body>
 
+<!-- HEADER -->
+
 <header>
-<h1>🌸 SHE RISE</h1>
-<p>Empower Every Woman, Inspire Every Dream</p>
+
+    <div class="logo-container">
+        <img src="she-rise-logo.png"
+             alt="SHE RISE Logo">
+    </div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="#about">About</a>
+        <a href="#features">Features</a>
+        <a href="#learning">Academy</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
 </header>
 
-<nav>
-<a href="#home">Home</a>
-<a href="#learning">Learning</a>
-<a href="#career">Career</a>
-<a href="#safety">Safety</a>
-<a href="#finance">Finance</a>
-</nav>
+<!-- HERO SECTION -->
 
-<div class="hero" id="home">
-<h2>Believe in Yourself!</h2>
-<p>Learn, Grow, Earn and Rise Together.</p>
-<a href="#learning" class="btn">Explore Now</a>
-</div>
+<div class="hero">
 
-<section id="learning">
-<h2>📚 Learning Hub</h2>
-<div class="cards">
-<div class="card">
-<h3>Computer Skills</h3>
-<p>Learn computer basics, Python and Java.</p>
-<a href="https://www.w3schools.com/">Start Learning</a>
+    <h1>Welcome to SHE RISE</h1>
+
+    <p>
+        Empowering Every Woman to Dream,
+        Learn, Grow and Achieve.
+        Your Journey Towards Independence Starts Here!
+    </p>
+
+    <a href="#features" class="btn">
+        Explore SHE RISE
+    </a>
+
 </div>
 
-<div class="card">
-<h3>English Skills</h3>
-<p>Improve your English communication.</p>
-<a href="https://www.bbc.co.uk/learningenglish">Learn English</a>
-</div>
+<!-- FEATURES SECTION -->
 
-<div class="card">
-<h3>Digital Skills</h3>
-<p>Explore technology and online skills.</p>
-<a href="https://www.freecodecamp.org/">Explore Skills</a>
-</div>
-</div>
+<section id="features">
+
+    <h2 class="section-title">
+        Discover Your Power
+    </h2>
+
+    <p class="section-description">
+        SHE RISE is a platform created to inspire,
+        support and empower women in every stage of life.
+    </p>
+
+    <div class="features">
+
+        <div class="feature-card">
+            <div class="feature-icon">📚</div>
+            <h3>Education</h3>
+            <p>
+                Learn new skills and improve your
+                knowledge through our learning resources.
+            </p>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-icon">💻</div>
+            <h3>Digital Skills</h3>
+            <p>
+                Develop computer knowledge and
+                technology skills for your future.
+            </p>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-icon">💼</div>
+            <h3>Career Growth</h3>
+            <p>
+                Explore opportunities and build
+                confidence for your career.
+            </p>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-icon">🌷</div>
+            <h3>Self Development</h3>
+            <p>
+                Discover your strengths, build confidence
+                and believe in yourself.
+            </p>
+        </div>
+
+    </div>
+
 </section>
 
-<section id="career">
-<h2>💼 Career Opportunities</h2>
-<div class="cards">
-<div class="card">
-<h3>Job Preparation</h3>
-<p>Prepare your resume and interview skills.</p>
-<a href="https://www.ncs.gov.in/">Explore Jobs</a>
-</div>
+<!-- LEARNING ACADEMY -->
 
-<div class="card">
-<h3>Work From Home</h3>
-<p>Discover remote work opportunities.</p>
-<a href="https://internshala.com/">Explore Opportunities</a>
-</div>
-</div>
+<section class="learning" id="learning">
+
+    <h2 class="section-title">
+        SHE RISE Learning Academy
+    </h2>
+
+    <p class="section-description">
+        Start learning today! Explore our beginner-friendly
+        programming and computer education resources.
+    </p>
+
+    <div class="features">
+
+        <div class="learning-card">
+            <h3>☕ Core Java</h3>
+            <p>
+                Learn Java programming from
+                the basics step by step.
+            </p>
+            <a href="java.html" class="small-btn">
+                Start Learning
+            </a>
+        </div>
+
+        <div class="learning-card">
+            <h3>🐍 Python</h3>
+            <p>
+                Discover Python programming
+                and develop coding skills.
+            </p>
+            <a href="python.html" class="small-btn">
+                Start Learning
+            </a>
+        </div>
+
+        <div class="learning-card">
+            <h3>💻 Computer Basics</h3>
+            <p>
+                Understand computers and
+                essential digital skills.
+            </p>
+            <a href="computer.html" class="small-btn">
+                Start Learning
+            </a>
+        </div>
+
+    </div>
+
+    <br><br>
+
+    <a href="learning.html" class="btn">
+        Explore All Learning Sessions
+    </a>
+
 </section>
 
-<section id="safety">
-<h2>🛡️ Women's Safety</h2>
-<div class="cards">
-<div class="card">
-<h3>Safety Awareness</h3>
-<p>Learn about personal safety and emergency support.</p>
-<a href="https://112.gov.in/">Emergency Help – 112</a>
-</div>
-</div>
+<!-- ABOUT SECTION -->
+
+<section class="about" id="about">
+
+    <h2 class="section-title">
+        About SHE RISE
+    </h2>
+
+    <p>
+        SHE RISE is more than a platform.
+        It is a movement to encourage women
+        to become confident, educated,
+        independent and successful.
+
+        <br><br>
+
+        We believe every woman deserves
+        an opportunity to learn, grow and
+        achieve her dreams.
+
+        <br><br>
+
+        Together, let's create a world where
+        every woman can rise and shine!
+    </p>
+
 </section>
 
-<section id="finance">
-<h2>💰 Financial Independence</h2>
-<div class="cards">
-<div class="card">
-<h3>Money Management</h3>
-<p>Understand savings, budgeting and financial planning.</p>
-<a href="https://www.rbi.org.in/">Financial Education</a>
-</div>
+<!-- JOIN SECTION -->
 
-<div class="card">
-<h3>Entrepreneurship</h3>
-<p>Discover business ideas and build your dreams.</p>
-<a href="https://www.startupindia.gov.in/">Explore Business</a>
-</div>
-</div>
+<section class="join" id="contact">
+
+    <h2>Your Dreams Matter!</h2>
+
+    <p>
+        Believe in yourself. Take the first step.
+        Learn something new every day.
+    </p>
+
+    <a href="learning.html" class="btn">
+        Begin Your Journey
+    </a>
+
 </section>
+
+<!-- FOOTER -->
 
 <footer>
-<p>© 2026 SHE RISE | Empowering Women Together ❤️</p>
-<p>Dream Big. Learn More. Rise Higher.</p>
+
+    <h3>SHE RISE – Empower Every Woman</h3>
+
+    <p>
+        Learn • Grow • Empower • Rise
+    </p>
+
+    <p>
+        © 2026 SHE RISE. All Rights Reserved.
+    </p>
+
 </footer>
 
 </body>
