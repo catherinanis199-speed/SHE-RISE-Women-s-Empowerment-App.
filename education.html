@@ -1,32 +1,360 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SHE RISE | Education Academy</title>
 
-    <title>SHE RISE | Education</title>
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
 
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+body {
+    font-family: Arial, sans-serif;
+    background: #fff5fa;
+    color: #39243b;
+    line-height: 1.6;
+}
 
-        body {
-            font-family: Arial, sans-serif;
-            background: #fff5fa;
-            color: #39243b;
-        }
-    </style>
+header {
+    background: white;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    box-shadow: 0 3px 12px #ddd;
+}
+
+.logo {
+    color: #922b82;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    text-decoration: none;
+    color: #762c76;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ed4b9a;
+}
+
+.hero {
+    background: linear-gradient(135deg, #f4c4df, #c7a6e8);
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h1 {
+    font-size: 45px;
+    color: #57245f;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 19px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #8e398f;
+    color: white;
+    padding: 13px 28px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: #e83e8c;
+}
+
+section {
+    padding: 65px 8%;
+    text-align: center;
+}
+
+.title {
+    color: #782d78;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.description {
+    max-width: 750px;
+    margin: 0 auto 35px;
+}
+
+.courses {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    padding: 30px 20px;
+    border-radius: 16px;
+    box-shadow: 0 5px 18px #ead8e5;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+}
+
+.card .icon {
+    font-size: 45px;
+}
+
+.card h3 {
+    color: #922b82;
+    margin: 12px 0;
+}
+
+.card p {
+    margin-bottom: 20px;
+}
+
+.card a {
+    background: #a13b91;
+    color: white;
+    padding: 10px 22px;
+    border-radius: 25px;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.card a:hover {
+    background: #e83e8c;
+}
+
+.why {
+    background: #fbe4f1;
+}
+
+.why p {
+    max-width: 800px;
+    margin: auto;
+    font-size: 17px;
+}
+
+.contact {
+    background: linear-gradient(135deg, #a13b91, #e58ab9);
+    color: white;
+}
+
+.contact h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.contact .btn {
+    background: white;
+    color: #782d78;
+    margin-top: 20px;
+}
+
+footer {
+    background: #39243b;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+@media(max-width: 700px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+}
+</style>
 </head>
 
 <body>
 
-    <header>
-        <h1>SHE RISE EDUCATION</h1>
-        <p>Knowledge is the key to success!</p>
-    </header>
+<header>
+    <div class="logo">🌸 SHE RISE</div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="#school">School</a>
+        <a href="#college">College</a>
+        <a href="#skills">Skills</a>
+        <a href="#about">About</a>
+    </nav>
+</header>
+
+<div class="hero">
+    <h1>SHE RISE EDUCATION</h1>
+
+    <p>
+        Education is the foundation of independence.
+        Learn Today, Lead Tomorrow!
+    </p>
+
+    <a href="#school" class="btn">Explore Education</a>
+</div>
+
+<section id="school">
+    <h2 class="title">School Education</h2>
+
+    <p class="description">
+        Build a strong foundation through school education
+        and develop your knowledge.
+    </p>
+
+    <div class="courses">
+
+        <div class="card">
+            <div class="icon">📚</div>
+            <h3>Primary Education</h3>
+            <p>Learning resources for Classes 1 to 5.</p>
+            <a href="#contact">Explore</a>
+        </div>
+
+        <div class="card">
+            <div class="icon">📖</div>
+            <h3>Middle School</h3>
+            <p>Learning resources for Classes 6 to 8.</p>
+            <a href="#contact">Explore</a>
+        </div>
+
+        <div class="card">
+            <div class="icon">🎓</div>
+            <h3>High School</h3>
+            <p>Learning resources for Classes 9 to 12.</p>
+            <a href="#contact">Explore</a>
+        </div>
+
+    </div>
+</section>
+
+<section id="college">
+    <h2 class="title">Higher Education</h2>
+
+    <p class="description">
+        Discover opportunities for higher studies
+        and build your future.
+    </p>
+
+    <div class="courses">
+
+        <div class="card">
+            <div class="icon">🏫</div>
+            <h3>College Guidance</h3>
+            <p>Explore college courses and study options.</p>
+            <a href="#contact">Explore</a>
+        </div>
+
+        <div class="card">
+            <div class="icon">🎓</div>
+            <h3>University Education</h3>
+            <p>Discover undergraduate and postgraduate studies.</p>
+            <a href="#contact">Explore</a>
+        </div>
+
+        <div class="card">
+            <div class="icon">🏆</div>
+            <h3>Scholarships</h3>
+            <p>Learn about scholarship opportunities.</p>
+            <a href="#contact">Explore</a>
+        </div>
+
+    </div>
+</section>
+
+<section id="skills" class="why">
+    <h2 class="title">Skill-Based Education</h2>
+
+    <p class="description">
+        Education goes beyond textbooks.
+        Develop practical skills to become confident
+        and independent.
+    </p>
+
+    <div class="courses">
+
+        <div class="card">
+            <div class="icon">💻</div>
+            <h3>Computer Education</h3>
+            <p>Learn computer basics and digital skills.</p>
+            <a href="computer.html">Explore</a>
+        </div>
+
+        <div class="card">
+            <div class="icon">👩‍💻</div>
+            <h3>Programming</h3>
+            <p>Explore Java, Python and coding.</p>
+            <a href="java.html">Explore</a>
+        </div>
+
+        <div class="card">
+            <div class="icon">🗣️</div>
+            <h3>Spoken English</h3>
+            <p>Improve your English communication skills.</p>
+            <a href="#contact">Explore</a>
+        </div>
+
+        <div class="card">
+            <div class="icon">🌟</div>
+            <h3>Personality Development</h3>
+            <p>Build confidence and leadership skills.</p>
+            <a href="#contact">Explore</a>
+        </div>
+
+    </div>
+</section>
+
+<section id="about">
+    <h2 class="title">Why SHE RISE Education?</h2>
+
+    <p class="description">
+        SHE RISE believes every woman deserves access
+        to quality education and opportunities.
+        Our mission is to encourage students,
+        working women and homemakers to learn,
+        develop skills and achieve their dreams.
+        Together, let's build a brighter future!
+    </p>
+</section>
+
+<section class="contact" id="contact">
+    <h2>Dream Big. Learn More. Rise Higher!</h2>
+
+    <p>Your education journey starts here.</p>
+
+    <a href="index.html" class="btn">Back to Home</a>
+</section>
+
+<footer>
+    <h3>SHE RISE – Education Academy</h3>
+    <p>Learn • Grow • Empower • Rise</p>
+    <p>© 2026 SHE RISE. All Rights Reserved.</p>
+</footer>
 
 </body>
 </html>
